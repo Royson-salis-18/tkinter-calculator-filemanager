@@ -1,19 +1,27 @@
-# Tkinter Calculator & Modern File Manager
+# Tkinter Calculator & Modern File Manager (`tkinter-calculator-filemanager`)
 
-Desktop GUI projects built with Python Tkinter: a basic calculator (`main.py`) and a modern card-based file/PDF/CSV manager (`filemanager.py`).
+Desktop Python **Tkinter** GUI suite containing a calculator (`main.py`) and a card-based file/PDF/CSV manager (`filemanager.py`) with JSON history tracking (`file_history.json`, `modern_file_history.json`).
 
-**Tech Stack:** Python, Tkinter, Pandas, PyPDF2
+---
 
-## How to Run
+## Architecture
+
+![Architecture](docs/architecture.svg)
+
+---
+
+## Tech Stack
+
+- Python, Tkinter, `pandas`, `PyPDF2`
+
+---
+
+## Setup & Usage
 
 ```bash
-python main.py         # Launch calculator
-python filemanager.py  # Launch modern file manager
+git clone https://github.com/Royson-salis-18/tkinter-calculator-filemanager.git
+cd tkinter-calculator-filemanager
+pip install pandas PyPDF2
+python3 main.py         # Calculator
+python3 filemanager.py  # Modern File Manager
 ```
-
-## Project Files
-
-- `file_history.json`
-- `filemanager.py`
-- `main.py`
-- `modern_file_history.json`
